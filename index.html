@@ -487,6 +487,8 @@ body.present main{margin-left:0}body.present .wrap{max-width:1320px;padding-bott
 .pc .pn{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2;color:var(--ink);min-height:2.4em}
 .pc .pp{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .pc .pp b{font-size:clamp(40px,4.2vw,52px);font-weight:900;letter-spacing:-.05em;line-height:.95;font-variant-numeric:tabular-nums}
+.pc .off{align-self:flex-start;font-size:13px;font-weight:800;padding:5px 11px;border-radius:var(--pill);background:var(--wash);color:var(--body)}
+.pc .off.hi{background:var(--mint);color:var(--navy);font-size:15px;padding:7px 14px}
 .pc .pp i{font-style:normal;font-size:13px;font-weight:700;color:var(--mute)}
 .pc .inc{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:16px}
 .pc .inc li{font-size:14.5px;font-weight:700;color:var(--ink);padding-left:28px;position:relative;line-height:1.35}
@@ -564,12 +566,12 @@ div.plan .pc::after{display:none}
   <div class="vh">
     <p class="eyebrow">Your Pricing</p>
     <h1 tabindex="-1">Priced By Resort Size, From <em>$395</em> Per Month</h1>
-    <p class="lede">Three tiers by unit count, for the 23 resorts on Kelly's property list, covering Purchasing and AP Automation together. Across all 23 resorts the average is $458 per resort, per month, against a list price of $650.</p>
+    <p class="lede">Three tiers by unit count, for the 23 resorts on Kelly's property list, covering Purchasing and AP Automation together. Across all 23 resorts the average is $458 per resort, per month, a total discount of about 30% off the $650 list price.</p>
   </div>
   <form class="cfg" id="cfg" autocomplete="off">
     <fieldset>
       <legend>Your three tiers <span>23 resorts</span></legend>
-      <div class="plans"><div class="plan"><span class="pc"><span class="chip">Tier 1</span><span class="pn">Smaller resorts, under 60 units</span><span class="pp"><b class="num">$395</b><i>per resort, per month</i></span><ul class="inc"><li>Purchasing &amp; Receiving</li><li>AP Automation</li></ul><dl><div><dt>Your resorts in this tier</dt><dd>12</dd></div><div><dt>Monthly, this tier</dt><dd>$4,740</dd></div></dl></span></div><div class="plan"><span class="pc"><span class="chip">Tier 2</span><span class="pn">Mid-size resorts, 60 to 149 units</span><span class="pp"><b class="num">$500</b><i>per resort, per month</i></span><ul class="inc"><li>Purchasing &amp; Receiving</li><li>AP Automation</li></ul><dl><div><dt>Your resorts in this tier</dt><dd>8</dd></div><div><dt>Monthly, this tier</dt><dd>$4,000</dd></div></dl></span></div><div class="plan"><span class="pc"><span class="chip">Tier 3</span><span class="pn">Larger resorts, 150 units and up</span><span class="pp"><b class="num">$595</b><i>per resort, per month</i></span><ul class="inc"><li>Purchasing &amp; Receiving</li><li>AP Automation</li></ul><dl><div><dt>Your resorts in this tier</dt><dd>3</dd></div><div><dt>Monthly, this tier</dt><dd>$1,785</dd></div></dl></span></div></div>
+      <div class="plans"><div class="plan"><span class="pc"><span class="chip">Tier 1</span><span class="pn">Smaller resorts, under 60 units</span><span class="pp"><b class="num">$395</b><i>per resort, per month</i></span><span class="off hi">39% off list</span><ul class="inc"><li>Purchasing &amp; Receiving</li><li>AP Automation</li></ul><dl><div><dt>Your resorts in this tier</dt><dd>12</dd></div><div><dt>Monthly, this tier</dt><dd>$4,740</dd></div></dl></span></div><div class="plan"><span class="pc"><span class="chip">Tier 2</span><span class="pn">Mid-size resorts, 60 to 149 units</span><span class="pp"><b class="num">$500</b><i>per resort, per month</i></span><span class="off">23% off list</span><ul class="inc"><li>Purchasing &amp; Receiving</li><li>AP Automation</li></ul><dl><div><dt>Your resorts in this tier</dt><dd>8</dd></div><div><dt>Monthly, this tier</dt><dd>$4,000</dd></div></dl></span></div><div class="plan"><span class="pc"><span class="chip">Tier 3</span><span class="pn">Larger resorts, 150 units and up</span><span class="pp"><b class="num">$595</b><i>per resort, per month</i></span><span class="off">8% off list</span><ul class="inc"><li>Purchasing &amp; Receiving</li><li>AP Automation</li></ul><dl><div><dt>Your resorts in this tier</dt><dd>3</dd></div><div><dt>Monthly, this tier</dt><dd>$1,785</dd></div></dl></span></div></div>
     </fieldset>
   <div class="price">
     <div class="side">
@@ -593,6 +595,7 @@ div.plan .pc::after{display:none}
       <div class="rate"><b id="oRate">$458</b><span>average per resort<br>per month</span></div>
       <p class="what"><span id="oWhat">Purchasing + AP Automation</span> · 23 resorts</p>
       <dl>
+        <div><dt>Total discount<small>Off the $650 list price, all 23 resorts</small></dt><dd><span class="w">30%</span></dd></div>
         <div><dt>Monthly<small id="oCalc">23 resorts across three tiers</small></dt><dd id="oMonth">$10,525</dd></div>
         <div><dt>Annual<small>12 months</small></dt><dd id="oYear">$126,300</dd></div>
         <div><dt>One-time setup<small id="oSetupNote">$500 per resort, waived on two years</small></dt><dd id="oSetup"><s>$11,500</s><span class="w">Waived</span></dd></div>
@@ -997,7 +1000,7 @@ var FAQ=[
   ['Answer pending','Can a purchase order carry a full paragraph of custom specifications?','For reserve projects like custom furniture, with fabric, finishes, dimensions and shipping details. Manual purchase orders in Reeco already take one-off items typed in by hand, priced and coded to a GL. We are confirming with our product team the best way to carry a full paragraph of specifications onto the purchase order your manufacturer receives, and we will show you the answer at the pricing review.']
  ]},
  {id:'new',h:'Answered Since Our Demo',d:'A question from December 16 we have now answered.',open:true,qs:[
-  ['','Can the price change with the size of the resort?','Yes. Your pricing has three tiers by unit count: $395 per resort, per month under 60 units, $500 for 60 to 149 units, and $595 for 150 units and up, for Purchasing and AP together. Across your 23 resorts that averages $458 per resort, per month. Every resort and its tier is on the pricing page.']
+  ['','Can the price change with the size of the resort?','Yes. Your pricing has three tiers by unit count: $395 per resort, per month under 60 units, $500 for 60 to 149 units, and $595 for 150 units and up, for Purchasing and AP together. Across your 23 resorts that averages $458 per resort, per month, about 30% off the $650 list price, and the smaller resorts get the deepest discount at 39%. Every resort and its tier is on the pricing page.']
  ]},
  {id:'ans',h:'Answered On December 16',d:'What we covered live on the demo.',qs:[
   ['','Would purchase orders be processed in Reeco or in HIA?','In Reeco. HIA stays your accounting system. Reeco creates the purchase orders and sends coded invoices to HIA.'],
